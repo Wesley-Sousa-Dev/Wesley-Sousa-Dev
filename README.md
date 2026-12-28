@@ -5,7 +5,7 @@
 Olá, eu sou o Wesley. Desenvolvo sistemas completos, da API e do banco de dados até a tela na web, no celular ou no desktop. Hoje divido meu tempo entre a SolarCell e projetos próprios.
 
 <p>
-  <a href="https://www.linkedin.com/in/wesley-sousa-tavares-b23546246/"><img src="https://img.shields.io/badge/LinkedIn-Wesley%20Sousa-0A66C2?style=for-the-badge" alt="LinkedIn de Wesley Sousa"></a>
+  <a href="https://www.linkedin.com/in/wesley-sousa-tavares-b23546246/"><img src="https://img.shields.io/badge/LinkedIn-Wesley%20Sousa-B91C1C?style=for-the-badge" alt="LinkedIn de Wesley Sousa"></a>
 </p>
 
 ## Stacks principais
@@ -51,10 +51,10 @@ Olá, eu sou o Wesley. Desenvolvo sistemas completos, da API e do banco de dados
 ## Atividade no GitHub
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wesley-Sousa-Dev&theme=tokyonight" width="100%" alt="Contribuições no último ano">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wesley-Sousa-Dev&theme=tokyonight&bg_color=1a0d10&title_color=ff7b7b&text_color=d3a5a5&icon_color=f04444&chart_color=f04444&border_color=45222a" width="100%" alt="Contribuições no último ano">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Wesley-Sousa-Dev&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Total de contribuições e sequência de dias">
+  <img src="https://streak-stats.demolab.com?user=Wesley-Sousa-Dev&hide_border=true&background=1a0d10&stroke=45222a&ring=f04444&fire=ff7b7b&currStreakNum=fbeeee&sideNums=fbeeee&currStreakLabel=ff7b7b&sideLabels=ff7b7b&dates=d3a5a5&locale=pt_BR" alt="Total de contribuições e sequência de dias">
 </p>
 <p align="center">
   <picture>
